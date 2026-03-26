@@ -57,26 +57,12 @@ Building scalable backend systems and LLM-powered applications with real-world i
 
 ---
 
-## 📌 Projects & Work
+## 📌 Recent Project
 
 ### 🧠 LLM Knowledge Assistant (RAG)
 
 * Built a retrieval-augmented system to query unstructured data
 * Reduced hallucinations using context-grounded responses
-
-### 🤖 LLM Agent with Tool Calling
-
-* Designed multi-step reasoning workflows (plan → act → observe)
-* Integrated APIs + retrieval for complex query handling
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JainMayankA&show_icons=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JainMayankA&layout=compact" />
-</p>
 
 ---
 
