@@ -69,6 +69,7 @@ Building scalable backend systems and LLM-powered applications with real-world i
 ## 🤝 Let's Connect
 
 <p align="center">
+<a href="https://jainmayanka.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://shields.io" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/jainmayanka"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
 <a href="mailto:maxjain71@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail" /></a>
 <a href="https://github.com/JainMayankA"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" /></a>
